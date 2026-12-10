@@ -1,29 +1,29 @@
-# Personal Website
+Personal Website
 
-My personal site that I made this site mostly for showing my projects and things that I like
-also I tried making this website more stylish I took inspiration for the style of the website the style of 90s japonese magazines 
+A website I made to show my projects and some of the things I like.
 
-## Website
+I also wanted to make it look interesting, so I took some inspiration from 90s Japanese magazines.
 
-**Visit:** [augustowong.com](https://augustowong.com)
+Website
 
-The website has three different topics:
+Visit: "augustowong.com" (https://augustowong.com)
 
-- **About** — info about me
-- **Projects** — My projects that are operational 
-- **Interests** — Things that I like 
+There are three sections:
 
-## What I used 
+- About — A bit about me
+- Projects — Stuff I've made
+- Interests — Things I like
+
+What I Used
 
 - HTML
 - CSS
 - JavaScript
 
+Development
 
-## Development
-
-This website is operational but I will implement more stuff as I work on it so expect more features in this site!
+The website is up and running, but I'll keep adding new stuff as I work on it!
 
 ---
 
-Made by Lingling aka me
+Made by Lingling, aka me.
