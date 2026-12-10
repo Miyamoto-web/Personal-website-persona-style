@@ -1,42 +1,29 @@
 # Personal Website
 
-A personal website designed as a digital archive of my projects, interests, and creative experiments.
-
-The website brings together my work with programming, game development, hardware, and other subjects I enjoy exploring.
-
-## About
-
-Hi! I'm Augusto, a student from Santa Catarina, Brazil.
-
-I enjoy building personal software and hardware projects, learning how things work, and turning ideas into something tangible. I'm particularly interested in programming, game development, electronics, mechatronics, and creative projects.
+My personal site that I made this site mostly for showing my projects and things that I like
+also I tried making this website more stylish I took inspiration for the style of the website the style of 90s japonese magazines 
 
 ## Website
 
 **Visit:** [augustowong.com](https://augustowong.com)
 
-The website is organized into four main sections:
+The website has three different topics:
 
-- **Home** — The main page and navigation.
-- **About** — A little information about me.
-- **Projects** — A collection of things I've built.
-- **Interests** — Topics, media, and subjects that inspire me.
+- **About** — info about me
+- **Projects** — My projects that are operational 
+- **Interests** — Things that I like 
 
-## Built With
+## What I used 
 
 - HTML
 - CSS
 - JavaScript
 
-## Design
-
-The visual direction is inspired by personal archives, editorial layouts, and Japanese graphic design.
-
-The website uses a restrained color palette, custom typography, and interactive navigation elements to create a distinctive visual identity.
 
 ## Development
 
-This website is an ongoing personal project. I use it to experiment with front-end development, visual design, and ways of presenting my work.
+This website is operational but I will implement more stuff as I work on it so expect more features in this site!
 
 ---
 
-Made by Augusto Wong.
+Made by Lingling aka me
