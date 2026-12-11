@@ -20,9 +20,15 @@ What I Used
 - CSS
 - JavaScript
 
-Development
+Development 
 
-The website is up and running, but I'll keep adding new stuff as I work on it!
+- Developement process
+I started this project with a really basic understanding of css and html
+but I also had to learn js from zero for some of the interaction of the site
+I also had to use more classes on the html I also had to learn how to load fonts and make links for other pages of my website 
+
+-Challenges
+My biggest challenge was that my texts elements in my html were being cut in half it was really difficult to discover what was the problem the solution was actually the padding
 
 ---
 
